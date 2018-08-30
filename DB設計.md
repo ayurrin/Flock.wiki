@@ -34,7 +34,7 @@ post_id   | text | -          | false |“Audy S1の異次元の走りを刮目�
 カラム名      | 型      | デフォルト | null  | 補足
 --------------|---------|------------|-------|-----
 id | integer | -   | false | 1
-url   | varchar | -          | false | “https://www.youtube.com/watch?v=yrGxnfAV1R0”
+content   | varchar | -          | false | “https://www.youtube.com/watch?v=yrGxnfAV1R0”
 title   | varchar | -          | false |“Audy S1"
 description   | text | -          | false |“Audy S1の異次元の走りを刮目せよ。”
 views   | integer | -          | false |500000
