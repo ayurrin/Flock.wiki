@@ -7,6 +7,7 @@ title   | varchar | -          | false |“Audy S1"
 contents   | text | -          | false |“Audy S1の異次元の走りを刮目せよ。”
 tag   | array | -          | false |[“アウディ“, “A8”, “アウディ A8"]
 image
+flag
 
 ### usersテーブル
 
@@ -16,6 +17,8 @@ id | integer | -   | false | 1
 name   | varchar | -          | false |“Audy S1"
 image   | text | -          | false |“Audy S1の異次元の走りを刮目せよ。”
 url   | integer | -          | false |500000
+flag
+
 
 
 ### user_postsテーブル
