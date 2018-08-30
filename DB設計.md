@@ -6,6 +6,7 @@ id | integer | -   | false | 1
 title   | varchar | -          | false |“Audy S1"
 contents   | text | -          | false |“Audy S1の異次元の走りを刮目せよ。”
 tag   | array | -          | false |[“アウディ“, “A8”, “アウディ A8"]
+image
 
 ### usersテーブル
 
