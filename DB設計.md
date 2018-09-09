@@ -33,6 +33,6 @@ post_id   | integer | -          | false |
 カラム名      | 型      | デフォルト | null  | 補足
 --------------|---------|------------|-------|-----
 id | integer | -   | false | 1
-content   | text | -          | false | “https://www.youtube.com/watch?v=yrGxnfAV1R0”
-sender_id   | integer | -          | false |“Audy S1"
-reciever_id    | integer | -          | false |“Audy S1の異次元の走りを刮目せよ。”
+content   | text | -          | false | 
+sender_id   | integer | -          | false |
+reciever_id    | integer | -          | false |
