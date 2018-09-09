@@ -3,10 +3,9 @@
 カラム名      | 型      | デフォルト | null  | 補足
 --------------|---------|------------|-------|-----
 id | integer | -   | false | 1
-title   | varchar | -          | false |“Audy S1"
-contents   | text | -          | false |“Audy S1の異次元の走りを刮目せよ。”
-tag   | array | -          | false |[“アウディ“, “A8”, “アウディ A8"]
-image
+title   | text | -          | false |
+contents   | text | -          | false |
+image | string |
 flag
 
 ### usersテーブル
@@ -14,9 +13,9 @@ flag
 カラム名      | 型      | デフォルト | null  | 補足
 --------------|---------|------------|-------|-----
 id | integer | -   | false | 1
-name   | varchar | -          | false |“Audy S1"
-image   | text | -          | false |“Audy S1の異次元の走りを刮目せよ。”
-url   | integer | -          | false |500000
+name   | string | -          | false |
+image   | string | -          | false |
+url   | string | -          | false |
 flag
 
 
@@ -26,14 +25,14 @@ flag
 カラム名      | 型      | デフォルト | null  | 補足
 --------------|---------|------------|-------|-----
 id | integer | -   | false | 1
-usser_id   | varchar | -          | false |“Audy S1"
-post_id   | text | -          | false |“Audy S1の異次元の走りを刮目せよ。
+user_id   | integer | -          | false |
+post_id   | integer | -          | false |
 
 ### messagesテーブル
 
 カラム名      | 型      | デフォルト | null  | 補足
 --------------|---------|------------|-------|-----
 id | integer | -   | false | 1
-content   | varchar | -          | false | “https://www.youtube.com/watch?v=yrGxnfAV1R0”
-sender_id   | varchar | -          | false |“Audy S1"
-reciever_id    | text | -          | false |“Audy S1の異次元の走りを刮目せよ。”
+content   | text | -          | false | “https://www.youtube.com/watch?v=yrGxnfAV1R0”
+sender_id   | integer | -          | false |“Audy S1"
+reciever_id    | integer | -          | false |“Audy S1の異次元の走りを刮目せよ。”
